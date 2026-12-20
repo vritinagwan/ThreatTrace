@@ -1,0 +1,41 @@
+text,label
+"The project meeting is confirmed for Thursday morning in room 204. Please reply if you need the agenda.",legitimate
+"Your library book renewal is complete and the new due date is 30 December. Thank you for using campus library.",legitimate
+"The monthly statement is ready in your regular account portal. Contact our office using the number on your card if you have questions.",legitimate
+"The workshop registration is confirmed. We look forward to seeing you at the campus auditorium next week.",legitimate
+"Your parcel has shipped. The tracking reference is included in your order history on our usual website.",legitimate
+"Please review the class timetable attached before Monday. The examination room details are on the student portal.",legitimate
+"Thanks for submitting the application. Our admissions team will review it and send an update next week.",legitimate
+"The team notes from today's planning session are attached for your review. Send corrections by Friday.",legitimate
+"Your appointment is confirmed for tomorrow at ten in the morning. Call the clinic reception to reschedule.",legitimate
+"The payment receipt is available in the billing section of your account. No action is required.",legitimate
+"The department seminar begins at two pm in the main hall. Registration is optional for students.",legitimate
+"Your course feedback has been received. Thank you for helping us improve the class.",legitimate
+"The office will be closed for the public holiday on Monday and will reopen Tuesday morning.",legitimate
+"Attached are the minutes from the student council meeting. The next meeting is scheduled for the first week of May.",legitimate
+"Your subscription renewal is scheduled for next month. You can review billing preferences from the account settings page.",legitimate
+"The laboratory safety orientation is booked for Friday. Please bring your student identification card.",legitimate
+"We received your support request and created a ticket. A staff member will reply during business hours.",legitimate
+"The library system will undergo planned maintenance this weekend. Normal service resumes on Sunday.",legitimate
+"Your order has been delivered to the address selected at checkout. View order details in your account.",legitimate
+"Please find the updated project schedule attached. Let me know if the proposed dates conflict with your availability.",legitimate
+"Your account will be suspended today. Verify your password immediately using this link or lose access.",phishing
+"Urgent payroll update required. Send your username and bank details now to prevent salary cancellation.",phishing
+"Congratulations you have won a prize. Claim your reward now by entering your card number and verification code.",phishing
+"Your mailbox is full and will be deleted. Click here immediately to upgrade storage and confirm your login.",phishing
+"Payment overdue. Open the attached invoice macro and enable content immediately to avoid legal action.",phishing
+"The CEO needs gift cards urgently. Buy them now and send the secret codes. Do not call because this is confidential.",phishing
+"We detected suspicious activity. Reset your account now at the link below or your account will be locked.",phishing
+"Your bank transfer is on hold. Confirm your identity with your PIN and one time passcode immediately.",phishing
+"A package delivery failed. Pay a small redelivery fee using this link to release your parcel today.",phishing
+"Final warning: tax refund expires tonight. Submit your bank account and password to receive the refund.",phishing
+"Your cloud account storage is disabled. Sign in immediately to restore access and prevent permanent deletion.",phishing
+"Please review this confidential document and enable macros to view the secure attachment.",phishing
+"Your student account will close within 24 hours. Verify your password now to keep your account active.",phishing
+"We have a secret business opportunity for you. Send your bank information today to receive a guaranteed payment.",phishing
+"Your invoice is overdue. Open this link immediately and enter your card details to avoid a legal penalty.",phishing
+"Security alert: your account has been compromised. Reply with your login code so we can protect your profile.",phishing
+"Claim your cash reward before midnight. Pay a small processing fee and provide your card number now.",phishing
+"Your package is waiting. Confirm your address and pay a redelivery charge through this urgent link.",phishing
+"The director requests an urgent confidential transfer. Do not verify by phone; send the money now.",phishing
+"Your password expires today. Click the verification link and enter your current password to avoid suspension.",phishing

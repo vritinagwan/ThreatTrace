@@ -1,0 +1,18 @@
+From: Account Security <security@micros0ft-support.example>
+Reply-To: verify@secure-account-check.example
+Return-Path: <bounce@secure-account-check.example>
+To: analyst@example.edu
+Subject: [SIMULATION] URGENT: Account access will expire today
+Date: Mon, 14 Dec 2026 10:15:00 +0530
+Message-ID: <training-phish-001@threattrace.example>
+Received: from unknown-relay.example (192.0.2.45) by mail.example.edu
+Authentication-Results: mail.example.edu; spf=fail; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+TRAINING SAMPLE — THIS IS NOT A REAL SECURITY ALERT.
+
+Your account access will expire today. Verify your password immediately at:
+https://account-check.example.invalid/login
+
+Do not reply to this message. This sample uses reserved example domains and a non-working .invalid link for safe classroom testing only.
